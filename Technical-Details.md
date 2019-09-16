@@ -5,3 +5,4 @@ Some things we use:
 - [CSS grid](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout) (see [Grid by Example](https://gridbyexample.com/))
 - [CSS custom media queries](https://drafts.csswg.org/mediaqueries-5/#custom-mq) with [postcss-custom-media](https://github.com/postcss/postcss-custom-media)
 - [Flexbox](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox)
+- [@supports](https://developer.mozilla.org/en-US/docs/Web/CSS/@supports)
