@@ -1,5 +1,6 @@
-References:
+Some helpful references:
 
+* [Atomic Design](http://bradfrost.com/blog/post/atomic-web-design/)
 * [BEM](http://getbem.com/)
 * [Every Layout](https://every-layout.dev/)
 * [Inclusive Components](https://inclusive-components.design)
